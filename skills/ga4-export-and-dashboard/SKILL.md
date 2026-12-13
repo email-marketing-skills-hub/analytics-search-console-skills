@@ -1,0 +1,16 @@
+---
+name: ga4-export-and-dashboard
+description: "Choose between GA4 API, exports, Looker Studio and BigQuery and design a share-safe revenue dashboard for website owners."
+---
+
+# Build Looker Studio and BigQuery reports
+
+1. Use GA4 native reports for a shared lightweight view, Looker Studio for a controlled dashboard, and BigQuery when event-level export or larger repeatable analysis is justified. Compare freshness, data schema, quota, credential choice, downstream cost and audience. Confirm before enabling BigQuery exports, access changes or paid resources.
+
+2. Create a page/device/source dashboard with consistent periods, timezones and definitions. Preserve numerator and denominator, avoid joining rates or multiplying rows, and do not treat modeled UI/API results as equivalent to raw BigQuery export. State whether data is delayed or provisional.
+
+3. Use authorized day aggregates; keep PII and identity data out of dashboards. For shared Looker reports, verify owner’s vs viewer’s data credentials and limit access. For an explicit BigQuery/Paid task start with read-only partition filters and cost estimates.
+
+4. Deliver a table or dashboard spec and reproducible source recipes, with dimensions, filters, formulas, refresh display and permissions before publication.
+
+[Google or product documentation](https://support.google.com/analytics/answer/9823238).

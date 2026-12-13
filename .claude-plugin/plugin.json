@@ -1,0 +1,34 @@
+{
+  "name": "automations-app-google-analytics-search-console",
+  "displayName": "Google Analytics & Search Console Skills - Automations.app",
+  "version": "1.0.0",
+  "description": "Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Connect GA4 APIs and Google’s MCP, and use Search Console’s API for search and AI performance. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue.",
+  "author": {
+    "name": "Poptin",
+    "url": "https://www.poptin.com/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://help.poptin.com/en/",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "Google Analytics",
+    "GA4",
+    "Google Search Console",
+    "GSC",
+    "Google Tag Manager",
+    "GTM",
+    "analytics API",
+    "MCP",
+    "custom reports",
+    "Explorations",
+    "SEO reporting",
+    "Search Analytics API",
+    "bounce rate",
+    "conversion tracking",
+    "key events",
+    "ecommerce analytics",
+    "Looker Studio",
+    "BigQuery",
+    "Poptin"
+  ]
+}

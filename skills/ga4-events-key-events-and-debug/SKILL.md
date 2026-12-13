@@ -1,0 +1,16 @@
+---
+name: ga4-events-key-events-and-debug
+description: "Map useful GA4 events, create key-event plans, register needed dimensions and verify via Tag Assistant, DebugView and processed reports."
+---
+
+# Define and debug GA4 key events
+
+1. List desired events with exact trigger, meaning, naming, parameters, consent and deduplication. Prefer Google’s [recommended event names](https://developers.google.com/analytics/devguides/collection/ga4/reference/events) when semantics match: generate_lead for an actual lead, sign_up for signup, purchase for a completed order.
+
+2. Decide reporting scope for each parameter. Use stable, low-cardinality, nonpersonal metadata; avoid URL query strings with IDs or personal info. Register needed custom definitions for reporting where applicable; don’t assume definitions backfill historic reporting.
+
+3. Mark only genuine business outcomes as key events if the user confirms that choice. Do not turn popup views, timers or close events into key events just to make bounce look better. Separate business outcome from the instrumentation used to observe it.
+
+4. Test trigger once, repeat behavior, blocked consent, invalid submission, legitimate success, test versus production traffic and app navigation. Watch the intended property in DebugView and check processed data later before calling the setup complete.
+
+[Google or product documentation](https://support.google.com/analytics/answer/12844695).

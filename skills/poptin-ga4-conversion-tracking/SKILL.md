@@ -1,0 +1,16 @@
+---
+name: poptin-ga4-conversion-tracking
+description: "Measure Poptin popup/form views and valid lead conversions in GA4 without duplicate tracking or sending sensitive form data."
+---
+
+# Track Poptin in GA4 and Tag Manager
+
+1. Inventory existing Poptin Conversion Code, Tag Manager listeners, GA4 tag and CMS/native integrations. Choose one event path per outcome; [Poptin's GA4 guide](https://help.poptin.com/en/article/how-to-integrate-poptin-with-ga4-1pf1ku5/) describes a Conversion Code integration, but use current GA4 Key events terminology and don't install another base tag to duplicate collection.
+
+2. Verified Poptin DOM events include poptinView, poptinClose and poptinSubmit. A poptinSubmit may be a link click configured to count as a conversion, not a lead. Use a nonpersonal variant or popup ID and verify the confirmed lead trigger before mapping to generate_lead; separate informational clicks and raw submits from confirmed opt-ins and qualified leads.
+
+3. Do not send email, phone, full URLs carrying personal info, form field values or person identifiers in GA4 payloads. Validate with Tag Assistant/DebugView, consent allowed/blocked, repeated submit, close, non-lead link, form failure and successful conversion cases. Filter test traffic appropriately.
+
+4. Report Poptin views and UI conversion counts alongside recorded GA event stages and downstream CRM/order evidence; consent, tool definitions and duplicate rules differ. No template edits, GTM publish or live activation without specific approval.
+
+[Google or product documentation](https://help.poptin.com/en/article/dom-events-how-it-works-1e32jhj/).

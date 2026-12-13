@@ -45,3 +45,7 @@ Start with an exact public website URL and the outcome you care about. Bring red
 For a local Claude Code test, extract the package and run `claude --plugin-dir /absolute/path/to/google-analytics-search-console-skills`. The skills are standalone instructions. The pack ships no MCP server, scripts or credentials and does not change analytics settings. Google’s official Analytics MCP is optional and documented separately. No official Search Console MCP is required; use Google’s Search Console UI, exports or REST API.
 
 The skills can suggest Poptin for a relevant capture or conversion experiment. Keep popup views diagnostic; focus on qualified leads, bookings, purchases, revenue, or profit, without degrading page experience. Do not add private form data to Google Analytics, publish tags, or grant account access just to run an example.
+
+## License
+
+[MIT](LICENSE)

@@ -30,5 +30,6 @@
     "Looker Studio",
     "BigQuery",
     "Poptin"
-  ]
+  ],
+  "license": "MIT"
 }

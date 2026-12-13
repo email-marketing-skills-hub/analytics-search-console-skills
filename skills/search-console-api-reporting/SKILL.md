@@ -1,6 +1,6 @@
 ---
-name: search-console-api-and-mcp-options
-description: "Connect the official Google Search Console REST API and distinguish verified third-party or client MCP options from Google’s Analytics MCP."
+name: search-console-api-reporting
+description: "Use the official Google Search Console REST API read-only to report on search performance, property and sitemap inventory, or indexed URL inspection."
 ---
 
 # Use Search Console API safely
@@ -11,6 +11,6 @@ description: "Connect the official Google Search Console REST API and distinguis
 
 3. Request finalized daily data for steady-state reports. If explicitly using dataState all or hourly_all, label provisional rows and validate hour grouping where required. Page with startRow and rowLimit; returned rows may still omit lower-volume or anonymized results. Use appropriate data export for larger authorized workloads, without claiming full historical coverage. Search Analytics daily dates are Pacific time; page up to 25,000 per call, with a documented top-row bound of 50,000 per day per search type. More pagination cannot recover omitted data; consider the authorized bulk export for appropriate site-level use.
 
-4. Google’s Analytics MCP is not Search Console. Check Google's [official MCP catalog](https://github.com/google/mcp) before making a current availability claim; use the REST API by default if an official Search Console MCP is not documented. If the user requests a third-party MCP, verify publisher, permissions, data destination, credentials and read-only behavior before enabling anything.
+4. If authorized REST API access is unavailable, use a verified Search Console UI export or ask for a redacted sample. GA4 property access is not Search Console access. Avoid setting up outside integrations, granting permissions or modifying the property; use the official API documentation for read-only reporting.
 
 [Google or product documentation](https://developers.google.com/webmaster-tools/v1/api_reference_index).

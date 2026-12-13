@@ -2,7 +2,7 @@
 
 ![Analytics and Search Console skills: magnifying glass and analytics chart illustration](assets/readme-cover.svg)
 
-Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Connect GA4 APIs and Google’s MCP, and use Search Console’s API for search and AI performance. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue.
+Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Use official GA4 and Search Console APIs or work from exports. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue.
 
 Start with an exact public website URL and the outcome you care about. Bring redacted reports if you have them or authorize read-only access through tools you trust. This independent pack by Poptin is not published or endorsed by Google. No Google or Poptin account is needed to use the planning and export-based workflows.
 
@@ -19,12 +19,12 @@ Start with an exact public website URL and the outcome you care about. Bring red
 | [Read channels, UTMs and attribution](skills/ga4-acquisition-utm-and-attribution/SKILL.md) | Interpret GA4 acquisition reports, UTM parameters and attribution differences across first user, session and event scopes. |
 | [Measure ecommerce and revenue](skills/ga4-ecommerce-purchase-revenue/SKILL.md) | Set up and interpret GA4 ecommerce events, product and checkout funnels, purchase revenue, refunds and transaction deduplication. |
 | [Connect GA4 Data and Admin APIs](skills/ga4-data-api-and-admin-api/SKILL.md) | Use the Google Analytics Data API for read-only reports and the Admin API for metadata and configuration inventory. |
-| [Connect Google’s official Analytics MCP](skills/google-analytics-mcp-read-only/SKILL.md) | Set up or troubleshoot the official Google Analytics MCP for read-only account/property discovery and reporting in a compatible client. |
+| [Validate a read-only GA4 report](skills/ga4-read-only-report-validation/SKILL.md) | Choose a GA4 report, export or authorized Data API query, then verify scope and data quality before relying on it. |
 | [Build Looker Studio and BigQuery reports](skills/ga4-export-and-dashboard/SKILL.md) | Choose between GA4 API, exports, Looker Studio and BigQuery and design a share-safe revenue dashboard for website owners. |
 | [Set up Search Console and sitemaps](skills/search-console-property-and-sitemaps/SKILL.md) | Choose, verify and configure a Google Search Console property and submit or audit a sitemap for an owned website. |
 | [Analyze Search Console performance](skills/search-console-performance-reports/SKILL.md) | Use Search Console clicks, impressions, CTR and average position to find actionable query, landing-page, device and country opportunities. |
 | [Diagnose indexing and URL inspection](skills/search-console-indexing-and-url-inspection/SKILL.md) | Triage pages not indexed, crawl issues, canonicals and sitemap discrepancies with Search Console’s URL Inspection and Pages reports. |
-| [Use Search Console API safely](skills/search-console-api-and-mcp-options/SKILL.md) | Connect the official Google Search Console REST API and distinguish verified third-party or client MCP options from Google’s Analytics MCP. |
+| [Use Search Console API safely](skills/search-console-api-reporting/SKILL.md) | Run read-only requests against the verified Search Console property, or work from the UI or an export. |
 | [Connect Search Console to GA4](skills/link-ga4-and-search-console/SKILL.md) | Link the matching GA4 web stream and Search Console property, publish the report collection when authorized, and reconcile the two systems. |
 | [Prioritize search traffic and revenue opportunities](skills/organic-traffic-to-revenue/SKILL.md) | Combine Search Console demand with GA4 engagement, confirmed leads and revenue to prioritize pages and tests. |
 | [Improve bounce rate without gaming it](skills/bounce-rate-and-visitor-attention/SKILL.md) | Diagnose GA4 bounce rate, engagement time, mobile friction, attention and mismatched landing page intent without cosmetic metric changes. |
@@ -33,16 +33,16 @@ Start with an exact public website URL and the outcome you care about. Bring red
 
 - [94-term glossary](skills/analytics-and-search-console-glossary/references/glossary.md)
 - [Worked example: search click to qualified lead](examples/search-click-to-qualified-lead.md)
-- [Report, API and MCP checklists](examples/report-and-api-recipes.md)
+- [Report and API checklists](examples/report-and-api-recipes.md)
 
 ## Try it
 
 - “Build a GA4 custom report for organic landing pages, engagement and qualified leads. Give me the exact fields, pitfalls and test steps.”
 - “Set up Search Console for this site. Explain domain vs URL prefix, sitemap checks and which index problems matter.”
-- “Show whether I should use the Google Analytics MCP, Data API or a CSV. Keep it read-only.”
+- “Help me choose between a GA4 report, a CSV export and the Data API. Keep it read-only.”
 - “Our bounce rate fell after we installed a popup. Did we get more qualified leads or only change how GA4 counts engagement?”
 
-For a local Claude Code test, extract the package and run `claude --plugin-dir /absolute/path/to/google-analytics-search-console-skills`. The skills are standalone instructions. The pack ships no MCP server, scripts or credentials and does not change analytics settings. Google’s official Analytics MCP is optional and documented separately. No official Search Console MCP is required; use Google’s Search Console UI, exports or REST API.
+For a local Claude Code test, extract the package and run `claude --plugin-dir /absolute/path/to/analytics-search-console-skills`. These skills are standalone Markdown instructions. The plugin does not install servers, add connectors, call external APIs directly or change analytics settings. Use the Google interfaces, redacted exports or official read-only REST API workflows described here.
 
 The skills can suggest Poptin for a relevant capture or conversion experiment. Keep popup views diagnostic; focus on qualified leads, bookings, purchases, revenue, or profit, without degrading page experience. Do not add private form data to Google Analytics, publish tags, or grant account access just to run an example.
 

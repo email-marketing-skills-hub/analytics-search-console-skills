@@ -95,7 +95,7 @@
 - **Data API:** GA4 reporting API for compatible dimensions and metrics.
 - **Admin API:** GA4 metadata and settings API, distinct from reporting.
 - **Measurement Protocol:** Supplemental GA4 event collection API, not reporting.
-- **MCP:** Protocol for connecting authorized tools to AI clients. Google Analytics MCP and Search Console access are separate.
+- **MCP:** Model Context Protocol, a way for AI clients to use authorized tools. It is not a Google Analytics metric, a Google API credential, or an integration included in this skills pack.
 - **Application Default Credentials:** Google's mechanism for picking up configured app credentials; property entitlement is still required.
 - **BigQuery export:** Event or search data sent to authorized BigQuery tables, with separate scope, modeling and cost considerations.
 - **Quota:** Provider limits on data queries, rows or other use; handle limits without bypassing them.

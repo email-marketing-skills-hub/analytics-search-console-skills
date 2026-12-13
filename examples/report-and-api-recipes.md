@@ -19,9 +19,9 @@ For an authorized numeric GA4 property, start with one complete week and a small
 
 Format returned rate fractions once; don't sum or average rates by default. Use weighted denominators for totals. See [Data API](https://developers.google.com/analytics/devguides/reporting/data/v1) and [schema](https://developers.google.com/analytics/devguides/reporting/data/v1/api-schema).
 
-## Google Analytics MCP checklist
+## Validate the first GA4 report
 
-Install/configure only with the account owner's approval. On supported clients follow [the official quickstart](https://developers.google.com/analytics/devguides/MCP) and [the source README](https://github.com/googleanalytics/google-analytics-mcp). Enable the Data/Admin APIs under the authorized project, configure Application Default Credentials with the read-only Analytics scope, verify property access, and first query account/property summaries. Use a bounded read-only report next. Hosted web clients may need a securely self-hosted server and client-specific OAuth setup; do not invent an official hosted endpoint. Keep optional writes off.
+Confirm the numeric property ID, property timezone, date range and metric scope. Start with one finalized day and an aggregate total. Compare it with a matching GA4 UI report or redacted export before adding dimensions. Document thresholding, sampling, attribution and time-zone differences. If access is unavailable, use a supplied redacted export or return a query plan; never ask for tokens or grant new access as part of analysis.
 
 ## Search Console Search Analytics request sketch
 

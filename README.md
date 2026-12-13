@@ -1,4 +1,4 @@
-# G Analytics & Search Console Skills - Automations.app
+# Analytics & Search Console Skills - Automations.app
 
 ![Google Analytics and Search Console skills: original magnifying glass and analytics chart illustration](assets/readme-cover.png)
 

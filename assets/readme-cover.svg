@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-labelledby="title description">
+  <title id="title">Analytics &amp; Search Console</title>
+  <desc id="description">Automations.app. 20 skills for measuring what turns traffic into revenue. A magnifying glass over an analytics chart on a lavender background.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#f6f2fc"/><stop offset="1" stop-color="#e2d9fa"/></linearGradient>
+    <linearGradient id="tile" x2="1" y2="1"><stop stop-color="#433580"/><stop offset="1" stop-color="#2e295f"/></linearGradient>
+    <clipPath id="bars-window"><rect x="842" y="191" width="302" height="207" rx="27"/></clipPath>
+  </defs>
+  <rect width="1280" height="640" fill="url(#background)"/>
+  <circle cx="1118" cy="144" r="430" fill="#c0aeea"/>
+  <circle cx="1249" cy="-38" r="370" fill="#d6c9f2"/>
+  <path d="M0 470C200 469 349 552 444 640H0Z" fill="#f0eafb"/>
+  <rect x="80" y="105" width="206" height="45" rx="22.5" fill="none" stroke="#a692d6" stroke-width="2"/>
+  <text x="183" y="133" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-weight="700" font-size="15" fill="#483481">AUTOMATIONS.APP</text>
+  <g fill="#302053" font-family="DejaVu Sans, Arial, sans-serif" font-size="64" font-weight="700">
+    <text x="75" y="262">Analytics</text>
+    <text x="75" y="346">&amp; Search Console</text>
+  </g>
+  <path d="M78 395.5H679" stroke="#b5a4de" stroke-width="2"/>
+  <g fill="#51406f" font-family="DejaVu Sans, Arial, sans-serif" font-size="26">
+    <text x="78" y="464">20 skills for measuring what</text>
+    <text x="78" y="504">turns traffic into revenue.</text>
+  </g>
+  <rect x="798" y="115" width="410" height="404" rx="94" fill="url(#tile)"/>
+  <rect x="844" y="207" width="298" height="207" rx="27" fill="#28234e"/>
+  <g clip-path="url(#bars-window)">
+    <rect x="842" y="191" width="302" height="207" fill="#f4effb"/>
+    <path d="M842 234H1144" stroke="#c6b6e7" stroke-width="5"/>
+    <g fill="#8a7cc0"><circle cx="869" cy="212" r="5.5"/><circle cx="891" cy="212" r="5.5"/><circle cx="913" cy="212" r="5.5"/></g>
+    <rect x="875" y="324" width="31" height="55" rx="7" fill="#b7a4e8"/>
+    <rect x="923" y="294" width="31" height="85" rx="7" fill="#9782d7"/>
+    <rect x="970" y="260" width="31" height="119" rx="7" fill="#745cc0"/>
+  </g>
+  <path d="M1113 384L1162 433" stroke="#f9bb81" stroke-width="17"/>
+  <path d="M1114 381L1161 428" stroke="#ffd6a3" stroke-width="11"/>
+  <circle cx="1078" cy="345" r="66" fill="#403178"/>
+  <circle cx="1078" cy="345" r="53" fill="#ffd6a3"/>
+  <path d="M1054 352L1071 335L1084 343L1102 323" fill="none" stroke="#7854b6" stroke-width="8" stroke-linejoin="round"/>
+</svg>

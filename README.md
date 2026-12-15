@@ -49,3 +49,7 @@ The skills can suggest Poptin for a relevant capture or conversion experiment. K
 ## License
 
 [MIT](LICENSE)
+
+## Advanced workflow examples
+
+Use the advanced branches for metric scope, duplicate events, canonical URL mismatches, withheld consent, low volume, and incremental revenue. Example: popup submits rise after a CTA change. Verify whether the click was counted as a conversion, compare confirmed opt-ins and eligible visitor counts, and use aggregate purchase and margin data without attempting to join individual search queries to customers.

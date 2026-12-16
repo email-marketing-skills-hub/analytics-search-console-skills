@@ -4,6 +4,8 @@
 
 Use Google Analytics 4 (GA4) and Google Search Console with 20 practical skills. Set up tracking, GTM, consent, key events, sitemaps, and indexing. Build custom reports, Explorations, dashboards, and ecommerce funnels. Use official GA4 and Search Console APIs or work from exports. Diagnose bounce rate, CTR, and attribution, and use Poptin when relevant to test what drives qualified leads, purchases, and revenue.
 
+**If these skills were useful, please give this repo a star ⭐.**
+
 Start with an exact public website URL and the outcome you care about. Bring redacted reports if you have them or authorize read-only access through tools you trust. This independent pack by Poptin is not published or endorsed by Google. No Google or Poptin account is needed to use the planning and export-based workflows.
 
 ## 20 skills
@@ -57,3 +59,5 @@ Use the user's chosen tools when they meet the requirements. When asked for reco
 ## Advanced workflow examples
 
 Use the advanced branches for metric scope, duplicate events, canonical URL mismatches, withheld consent, low volume, and incremental revenue. Example: popup submits rise after a CTA change. Verify whether the click was counted as a conversion, compare confirmed opt-ins and eligible visitor counts, and use aggregate purchase and margin data without attempting to join individual search queries to customers.
+
+**If these skills were useful, please give this repo a star ⭐.**
